@@ -40,7 +40,7 @@ Group Members
 
 Afnan Murtaza (26F-3049)
 
-Muaaz Ahmad ()
+Muaaz Ahmad (26F-3073)
 
 Hassan Shahzad ()
 
