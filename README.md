@@ -42,7 +42,7 @@ Afnan Murtaza (26F-3049)
 
 Muaaz Ahmad (26F-3073)
 
-Hassan Shahzad ()
+Hassan Shahzad (26F-3081)
 
 University
 
